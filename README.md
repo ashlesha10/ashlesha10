@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=0F766E&center=true&vCenter=true&width=760&lines=Senior+Data+Engineer;Cloud+Data+Platforms+%7C+Analytics+Engineering;Python+%2B+SQL+%2B+Airflow+%2B+AWS;1.3+Billion+Events+Per+Day)](https://git.io/typing-svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ashleshakshirsagar.info/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ashleshakshirsagar.mystrikingly.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashleshakshirsagar/)
 [![GitHub](https://img.shields.io/badge/GitHub-View_My_Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashlesha10?tab=repositories)
 
@@ -152,7 +152,7 @@ I care about more than moving data from point A to point B. The best platforms h
 ### Have an interesting data problem? Let’s talk.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashleshakshirsagar/)
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.ashleshakshirsagar.info/)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ashleshakshirsagar.mystrikingly.com/)
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,55:0F766E,100:0F172A&height=120&section=footer)
 
